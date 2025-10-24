@@ -6,7 +6,7 @@
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #ff6b9d 0%, #c44569 100%);
     min-height: 100vh;
     color: #333;
 }
@@ -20,7 +20,7 @@ header {
 
 header h1 {
     font-size: 2.5rem;
-    color: #667eea;
+    color: #ff6b9d;
     margin-bottom: 0.5rem;
 }
 
@@ -74,7 +74,7 @@ header p {
 }
 
 .book-author {
-    color: #667eea;
+    color: #ff6b9d;
     font-size: 1rem;
     margin-bottom: 0.5rem;
 }
@@ -96,7 +96,7 @@ header p {
 .book-price {
     font-size: 1.5rem;
     font-weight: bold;
-    color: #764ba2;
+    color: #c44569;
     margin-top: auto;
 }
 
